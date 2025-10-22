@@ -1,0 +1,6 @@
+C:\Users\USUARIO\Desktop\8454_SEMANA09\OperacionesAritmeticas\bin\Debug\OperacionesAritmeticas.dll
+C:\Users\USUARIO\Desktop\8454_SEMANA09\OperacionesAritmeticas\bin\Debug\OperacionesAritmeticas.pdb
+C:\Users\USUARIO\Desktop\8454_SEMANA09\OperacionesAritmeticas\obj\Debug\OperacionesAritmeticas.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Desktop\8454_SEMANA09\OperacionesAritmeticas\obj\Debug\OperacionesAritmeticas.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\8454_SEMANA09\OperacionesAritmeticas\obj\Debug\OperacionesAritmeticas.dll
+C:\Users\USUARIO\Desktop\8454_SEMANA09\OperacionesAritmeticas\obj\Debug\OperacionesAritmeticas.pdb
